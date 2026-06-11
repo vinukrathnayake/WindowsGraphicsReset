@@ -34,9 +34,9 @@ Bypassing manual right-clicks directly triggers the User Account Control (UAC) s
 (Optional Cosmetics) Click Change Icon... from the properties box and parse system resources like %SystemRoot%\System32\shell32.dll or imageres.dll to find an intuitive display or system sync glyph.
 
 ## 🛠️ Requirements & Compatibility
-Operating System: Windows 10, Windows 11, or Windows Server (2016/2019/2022) Architecture architectures.
-Host Environment: PowerShell Engine 5.1 or PowerShell Core 7.x+.
-Permissions: Local Administrator privilege authorization required (or UAC elevation challenge confirmation).
+**Operating System:** Windows 10, Windows 11, or Windows Server (2016/2019/2022) Architecture architectures.
+**Host Environment:** PowerShell Engine 5.1 or PowerShell Core 7.x+.
+**Permissions:** Local Administrator privilege authorization required (or UAC elevation challenge confirmation).
 
 ## 📄 License
 This utility is structured under the terms of the MIT License. Feel free to modify, distribute, and integrate it into your automated workstation configurations.
